@@ -170,6 +170,15 @@ An early model trained on a 4th Generation Pokemon game.
 
 ![Pokemon](https://madebyoll.in/posts/game_emulation_via_dnn/neural_notwork_3.gif)
 
+### Dream Crafter (Craftax-Classic)
+[![Demo](https://img.shields.io/badge/demo-green)](https://huggingface.co/spaces/Divi19/dream-crafter)
+[![Open Source](https://img.shields.io/badge/open%20source-blue)](https://github.com/Divi19/dream-crafter)
+[![Weights](https://img.shields.io/badge/weights-yellow)](https://huggingface.co/Divi19/dream-crafter)
+
+An 8.0M diffusion world model of Craftax-Classic with pixel map memory, playable live in the browser at ~18.5 fps (54 ms/frame) via ONNX Runtime Web / WebGPU.
+
+![Dream Crafter](https://huggingface.co/Divi19/dream-crafter/resolve/main/dream/sample.gif)
+
 ## Papers
 
 Game Papers:
